@@ -1,0 +1,5 @@
+// BASE_URL == localhost:3000
+// BLOGS_URL == BASE_URL/blpgs && METHOD == "GET"
+// BLOGS_URL == BASE_URL/blogs/:id && METHOD == "GET"
+
+// BLOGS_URL == BASE_URL/blogs && METHOD == "POST"
