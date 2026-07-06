@@ -187,25 +187,27 @@ app.delete('/blogs/:id', (req, res) => {
         if (getIndex === -1) {
             return res.status(404).json({
                 success: false,
-                message: `Blog with id ${blogId} not found.`
+                message: `Blog with id ${blogId} not found !!!`
             })
         }
-
+ 
+        // blog now remove object from BD
         let deletedBlog = blogs.splice(getIndex, 1)
 
         res.status(200).json({
             success: true,
             data: deletedBlog[0],
-            message: 'Blog deleted successfully.'
+            message: 'Blog with id ${blogId} Removed successfully'
+        
         })
 
     } catch (error) {
 
         res.status(500).json({
             success: false,
-            message: 'Error deleting blog.',
+            message: 'Error deleting blog !!!',
             error: error.message
-        })
+        }) 
 
     }
 
